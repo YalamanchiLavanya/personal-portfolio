@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yalamanchi Lavanya | Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #000;
+    }
+
+    body {
+      background: radial-gradient(circle at center,#002b00 #000);
+      background-color: black;
+      text-align: center;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      padding: 20px;
+    }
+
+    .profile-box {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 30px 20px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.profile-pic img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 4px solid black;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  margin-bottom: 20px;
+}
+
+.profile-box h1 {
+  margin: 10px 0;
+  font-size: 28px;
+  color: black
+}
+
+.profile-box h2 {
+  font-size: 16px;
+  color: blue;
+  margin-bottom: 20px;
+}
+
+.profile-box p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #2980b9;
+}
+
+
+    .about-box {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+  text-align: center;
+}
+
+.about-box h1 {
+  font-size: 28px;
+  color: red;
+  margin-bottom: 20px;
+}
+
+.about-box p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+.about-box strong {
+  color: #2c3e50;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.stat-box {
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  width: 180px;
+  transition: transform 0.2s ease;
+}
+
+.stat-box:hover {
+  transform: translateY(-5px);
+}
+
+.stat-box h3 {
+  font-size: 28px;
+  color: #3498db;
+  margin: 0;
+}
+
+.stat-box p {
+  margin-top: 8px;
+  font-size: 16px;
+  color: #555;
+}
+
+    .education-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+}
+
+.education-container h2 {
+  font-size: 28px;
+  color: red;
+  margin-bottom: 10px;
+}
+
+.education-container > p {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.edu-item {
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  text-align: left;
+  max-width: 700px;
+  transition: transform 0.2s ease;
+}
+
+.edu-item:hover {
+  transform: translateY(-5px);
+}
+
+.edu-item h3 {
+  margin-top: 0;
+  font-size: 20px;
+  color: #34495e;
+}
+
+.edu-item p {
+  margin: 5px 0;
+  color: #555;
+}
+
+.edu-item span {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9f9f9;
+  margin: 0;
+  padding: 0;
+}
+
+.skills-section {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.skills-section h1 {
+  color: #e63946;
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.skills-section p {
+  color: #555;
+  font-size: 1rem;
+  margin-bottom: 40px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.skill-category {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  padding: 20px;
+  text-align: center;
+}
+
+.skill-category h2 {
+  color: #0077b6;
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+}
+
+.skills-box span {
+  display: inline-block;
+  background-color: #1e90ff;
+  color: white;
+  border-radius: 8px;
+  padding: 6px 12px;
+  margin: 5px;
+  font-size: 0.9rem;
+}
+.projects-section{
+    max-width:1200px;
+    margin:40px auto;
+    padding:30px;
+    background:whitesmoke;
+    border-radius:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.projects-section h2{
+    text-align:center;
+    color:red;
+    font-size:2rem;
+}
+
+.project-subtitle{
+    text-align:center;
+    margin:15px 0 30px;
+    color:#555;
+}
+
+.project-card{
+    border-left:6px solid #00a8ff;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.08);
+}
+
+.project-left h3{
+    color:#333;
+    margin-bottom:10px;
+}
+
+.project-left span{
+    color:#0077b6;
+    font-weight:600;
+}
+
+.project-right p{
+    line-height:1.7;
+    color:#555;
+}
+
+.project-right ul{
+    padding-left:20px;
+}
+
+.project-right li{
+    margin:8px 0;
+}
+
+.project-right h4{
+    color:#0077b6;
+    margin-top:20px;
+}
+
+.project-right a{
+    display:inline-block;
+    margin-top:10px;
+    padding:10px 18px;
+    background:#3498db;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+}
+
+.project-right a:hover{
+    background:#2980b9;
+}
+.experience-section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.experience-section h2 {
+  font-size: 2.2rem;
+  text-align: center;
+  margin-bottom: 1rem;
+  color: red;
+}
+
+.exp-subtitle {
+  text-align: center;
+  color: black;
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+.experience-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.experience-card {
+  display: flex;
+  flex-direction: column;
+  border-left: 6px solid #ccc;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.exp-left {
+  margin-bottom: 1rem;
+}
+
+.exp-left h3 {
+  margin: 0;
+  color: #333;
+  font-size: 1.2rem;
+}
+
+.exp-left p,
+.exp-left span,
+.exp-left small {
+  margin: 0.3rem 0;
+  color: #666;
+}
+
+.exp-right p {
+  margin: 0.5rem 0 1rem;
+  color: #444;
+}
+
+.exp-right h4 {
+  margin: 1rem 0 0.5rem;
+  color: #007acc;
+}
+
+.exp-right ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.tech-list {
+  font-weight: bold;
+  color: #333;
+  margin-top: 0.3rem;
+}
+
+.green-border {
+  border-left-color: #28a745;
+}
+
+.orange-border {
+  border-left-color: #fd7e14;
+}
+
+.blue-border {
+  border-left-color: #007bff;
+}
+.pink-border {
+  border-left-color: pink;
+}
+
+
+@media (min-width: 768px) {
+  .experience-card {
+    flex-direction: row;
+    gap: 2rem;
+  }
+
+  .exp-left {
+    flex: 1;
+  }
+
+  .exp-right {
+    flex: 2;
+  }
+}
+.profile-box,
+.about-box,
+.stat-box,
+.edu-item,
+.skill-category,
+.experience-card,
+.education-container,
+.skills-section,
+.experience-section {
+  background-color:whitesmoke;
+}
+.contact-section{
+    max-width:1000px;
+    margin:40px auto;
+    padding:40px 20px;
+    background:whitesmoke;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.contact-section h2{
+    color:red;
+    font-size:2rem;
+    margin-bottom:10px;
+}
+
+.contact-section p{
+    color:#555;
+    margin-bottom:30px;
+}
+
+.contact-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.contact-card{
+    width:220px;
+    padding:20px;
+    border-radius:12px;
+    background:#fff;
+    box-shadow:0 4px 10px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.contact-card:hover{
+    transform:translateY(-5px);
+}
+
+.contact-card h3{
+    margin-bottom:10px;
+    color:#0077b6;
+}
+
+.contact-card a{
+    text-decoration:none;
+    color:#333;
+    word-break:break-word;
+}
+
+.contact-card a:hover{
+    color:#3498db;
+}
+
+  </style>
+</head>
+<body>
+
+  <section class="profile-box">
+  <div class="profile-pic">
+    <img src="my pic.png" alt="Profile Photo">
+  </div>
+
+  <h1>YALAMANCHI LAVANYA</h1>
+  <h2>Computer Science & Data Science enthusiast | Always learning, always growing</h2>
+
+  <p>
+    Driven by a love for technology and a thirst for innovative solutions, I'm currently immersed in learning full-stack development with HTML, CSS, and JavaScript. Alongside, I'm honing my skills in Data Analysis to unlock new insights. Pursuing my B.Tech at NSRIT, Sontyam, I'm excited to chart my journey in the dynamic world of tech and stay at the forefront of emerging trends.
+  </p>
+
+  <div class="buttons">
+  <a href="lavanya cv.pdf" target="_blank" class="btn resume">📄 Resume</a>
+ <a href="contact.html" class="btn">✉️ Contact Me</a>
+</div>
+
+</section>
+
+
+ <section class="about-box">
+  <h1>About Me</h1>
+  <p>
+    I am a recent Graduate student in <strong>Computer Science and Data Science Engineering</strong> from <strong>NSRIT, Sontyam</strong>. I am passionate about <strong>Data Analysis, Machine Learning, Web Development, Android Application Development</strong>, and <strong>Big Data Technologies</strong>. I enjoy turning raw data into meaningful insights and solving real-world problems through predictive models and visualization techniques.
+  </p>
+  <p>
+    With hands-on experience in <strong>Python,SQL, Pandas,</strong>, and <strong>Data Visualization (Matplotlib, Power BI, Tableau)</strong>, I bring both theoretical knowledge and practical expertise to every project I work on.
+  </p>
+
+  <div class="stats">
+    <div class="stat-box">
+      <h3>10+</h3>
+      <p>Projects</p>
+    </div>
+    <div class="stat-box">
+      <h3>7.95</h3>
+      <p>Current GPA</p>
+    </div>
+    <div class="stat-box">
+      <h3>3+</h3>
+      <p>Internships</p>
+    </div>
+  </div>
+</section>
+
+
+<div class="education-container">
+  <h2>Education</h2>
+  <p>My academic journey in Computer Science & Data Science Engineering</p>
+
+  <div class="edu-item">
+    <h3>B.Tech in Computer Science & Data Science Engineering</h3>
+    <p>📍 NSRIT, Sontyam</p>
+    <p>📅 2022 - Present</p>
+    <span>CGPA: 7.96</span>
+  </div>
+
+  <div class="edu-item">
+    <h3>Intermediate</h3>
+    <p>📍 Prathibha Junior College, Palasa</p>
+    <p>📅 2021</p>
+    <span>Percentage: 72.1%</span>
+  </div>
+
+  <div class="edu-item">
+    <h3>SSC</h3>
+    <p>📍 Amalapadu</p>
+    <p>📅 2020</p>
+    <span>Percentage: 93.6%</span>
+  </div>
+</div>
+
+ 
+  <section class="skills-section">
+    <h2>Skills & Expertise</h2>
+    <p>Technical competencies developed through academic projects, internships, and self-learning in the field of Data Science and Development.</p>
+
+    <div class="skills-container">
+
+      <div class="skill-category">
+        <h3>Data Analysis & Manipulation</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Numpy</span>
+          <span class="skill-tag">Pandas</span>
+          <span class="skill-tag">Excel</span>
+          <span class="skill-tag">Data Wrangling</span>
+          <span class="skill-tag">Data Cleaning</span>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3>Web Development</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">HTML</span>
+          <span class="skill-tag">CSS</span>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3>Android Application Development</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">XML</span>
+          <span class="skill-tag">Java</span>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3>Development Tools</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">MySQL</span>
+          <span class="skill-tag">VS Code</span>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3>Visualization Tools</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Power BI</span>
+          <span class="skill-tag">Tableau</span>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3>Machine Learning</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Regression</span>
+          <span class="skill-tag">Classification</span>
+          <span class="skill-tag">Clustering</span>
+        </div>
+      </div>
+
+      <div class="skill-category">
+        <h3>Programming Languages</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Python</span>
+          <span class="skill-tag">R</span>
+          <span class="skill-tag">SQL</span>
+          <span class="skill-tag">C</span>
+          <span class="skill-tag">Java</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+<!-- Projects Section -->
+<section class="projects-section">
+  <h2>Projects</h2>
+  <p class="project-subtitle">
+    A collection of projects demonstrating my skills in AI, Python, Machine Learning, and Android Development.
+  </p>
+
+  <div class="project-card">
+    <div class="project-left">
+      <h3>SmartLingua – AI Language Translator & Voice Assistant</h3>
+      <span>Python | Streamlit | Google Translate API | Speech Recognition | Text-to-Speech</span>
+    </div>
+
+    <div class="project-right">
+      <p>
+        SmartLingua is an AI-powered language translation application that enables users to translate text into multiple languages. It also provides speech-to-text and text-to-speech functionality, allowing users to interact using both voice and text. The application is built with Python and Streamlit, offering a simple and interactive user interface.
+      </p>
+
+      <h4>Key Features</h4>
+      <ul>
+        <li>🌍 Translate text into multiple languages instantly.</li>
+        <li>🎤 Voice-to-text conversion using Speech Recognition.</li>
+        <li>🔊 Text-to-speech output for translated text.</li>
+        <li>📝 Clean and interactive Streamlit interface.</li>
+        <li>⚡ Fast and user-friendly language translation.</li>
+      </ul>
+
+      <h4>Technologies Used</h4>
+      <p class="tech-list">
+        Python, Streamlit, Googletrans, SpeechRecognition, gTTS,
+        PyAudio, HTML, CSS
+      </p>
+
+      <h4>GitHub</h4>
+      <a href="https://github.com/YalamanchiLavanya/SmartLingua-MultiLingua-Conversion-System" target="_blank">
+        View Project
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="experience-section" id="experience">
+  <h2>Professional Experience</h2>
+  <p class="exp-subtitle">
+    Practical internships and project experiences across app development, AI/ML, and full stack technologies.
+  </p>
+
+  <div class="experience-container">
+    
+   
+    <div class="experience-card green-border">
+      <div class="exp-left">
+        <h3>Intern</h3>
+        <p>AI & Machine Learning Internship</p>
+        <span>Demy Software Solutions</span><br>
+        <small>Jun 2024 – Jul 2024 • Visakhapatnam, India</small>
+      </div>
+
+      <div class="exp-right">
+        <p>Completed a 1-month internship focusing on AI/ML fundamentals, model development, and evaluation.</p>
+        <h4>Key Achievements:</h4>
+        <ul>
+          <li>Implemented supervised and unsupervised ML algorithms</li>
+          <li>Developed and tuned ML models using real-world datasets</li>
+          <li>Performed data preprocessing and feature engineering</li>
+          <li>Gained practical exposure to AI-driven applications</li>
+        </ul>
+        <h4>Technologies Used:</h4>
+        <p class="tech-list">Python, Pandas, NumPy, Scikit-Learn, Matplotlib</p>
+      </div>
+    </div>
+
+   
+    <div class="experience-card orange-border">
+      <div class="exp-left">
+        <h3>Intern</h3>
+        <p>Full Stack Development</p>
+        <span>Technoverse Software Solutions</span><br>
+        <small>May 2024 – Jul 2024 • Remote</small>
+      </div>
+
+      <div class="exp-right">
+        <p>Completed a 2-month Full Stack Development internship covering front-end and back-end technologies.</p>
+        <h4>Key Achievements:</h4>
+        <ul>
+          <li>Developed dynamic websites using HTML, CSS, and JavaScript</li>
+          <li>Created RESTful APIs and managed backend logic</li>
+          <li>Worked on database integration and authentication</li>
+          <li>Collaborated with a team to deliver complete web projects</li>
+        </ul>
+        <h4>Technologies Used:</h4>
+        <p class="tech-list">HTML, CSS, JavaScript, Node.js, Express.js, MongoDB</p>
+      </div>
+    </div>
+
+   
+    <div class="experience-card blue-border">
+      <div class="exp-left">
+        <h3>Intern</h3>
+        <p>Android Application Development</p>
+        <span>APSSDC</span><br>
+        <small>Apr 2025 – Jun 2025 • Online</small>
+      </div>
+
+      <div class="exp-right">
+        <p>Completed internship focused on Android app design, development, and user experience.</p>
+        <h4>Key Achievements:</h4>
+        <ul>
+          <li>Developed functional Android apps using Android Studio</li>
+          <li>Learned UI design principles with XML layouts</li>
+          <li>Implemented Firebase for data storage and authentication</li>
+          <li>Presented final app prototype during evaluation</li>
+        </ul>
+        <h4>Technologies Used:</h4>
+        <p class="tech-list">Android Studio, Java, XML, Firebase</p>
+      </div>
+    </div>
+
+    
+    <div class="experience-card pink-border">
+      <div class="exp-left">
+        <h3>Data Science Intern</h3>
+        <p>Altair & EduSkills (AICTE)</p>
+        <span>Nadimpalli Satyanarayana Raju Institute of Technology</span><br>
+        <small>Jul 2025 – Sep 2025 • Online</small>
+      </div>
+
+      <div class="exp-right">
+        <p>Completed a 10-week Data Science Master Virtual Internship supported by Altair and EduSkills.</p>
+        <h4>Key Achievements:</h4>
+        <ul>
+          <li>Worked on data preprocessing, EDA, and ML model implementation</li>
+          <li>Used algorithms for predictive modeling and data visualization</li>
+          <li>Gained hands-on experience with AI tools and platforms</li>
+          <li>Used Altair platforms for analytics and deployment</li>
+        </ul>
+        <h4>Technologies Used:</h4>
+        <p class="tech-list">Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+<section class="contact-section" id="contact">
+    <h2>Contact Me</h2>
+    <p>Feel free to connect with me for opportunities, collaborations, or discussions.</p>
+
+    <div class="contact-container">
+
+        <div class="contact-card">
+            <h3>📞 Phone</h3>
+            <a href="tel:+918309839934">+91 8309839934</a>
+        </div>
+
+        <div class="contact-card">
+            <h3>📧 Email</h3>
+            <a href="mailto:lavanyayalamanchi2005@gmail.com">lavanyayalamanchi2005@gmail.com</a>
+        </div>
+
+        <div class="contact-card">
+            <h3>💼 LinkedIn</h3>
+            <a href="https://www.linkedin.com/in/lavanya-yalamanchi/" target="_blank">
+                linkedin.com/in/your-linkedin
+            </a>
+        </div>
+
+        <div class="contact-card">
+            <h3>💻 GitHub</h3>
+            <a href="https://github.com/YalamanchiLavanya" target="_blank">
+                github.com/yourusername
+            </a>
+        </div>
+
+    </div>
+</section>
+</body>
+</html>
